@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JAVA vs JS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="header">
+        <h1>JAVA ≠ JAVASCRIPT</h1>
+        <p>Guide condensé des différences fondamentales</p>
+    </div>
+   
+    <button class="print-button" onclick="window.print()">📄 Générer le PDF</button>
+   
+    <div class="key-differences">
+        <h2>🚨 DIFFÉRENCES CLÉS</h2>
+        <table class="comparison-table">
+            <thead>
+                <tr>
+                    <th>Aspect</th>
+                    <th>Java</th>
+                    <th>JavaScript</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Type de langage</strong></td>
+                    <td class="java-col"><span class="highlight">COMPILÉ</span><br>Code → Bytecode → Exécution</td>
+                    <td class="js-col"><span class="highlight">INTERPRÉTÉ</span><br>Code directement exécuté</td>
+                </tr>
+                <tr>
+                    <td><strong>Typage</strong></td>
+                    <td class="java-col"><span class="highlight">STATIQUE</span><br>Types déclarés à l'avance</td>
+                    <td class="js-col"><span class="highlight">DYNAMIQUE</span><br>Types déterminés à l'exécution</td>
+                </tr>
+                <tr>
+                    <td><strong>Environnement</strong></td>
+                    <td class="java-col"><span class="highlight">JVM</span><br>Java Virtual Machine</td>
+                    <td class="js-col"><span class="highlight">NAVIGATEUR/NODE.JS</span><br>Moteur JavaScript (V8, etc.)</td>
+                </tr>
+                <tr>
+                    <td><strong>Syntaxe</strong></td>
+                    <td class="java-col"><span class="highlight">VERBEUSE</span><br>Structure stricte et formelle</td>
+                    <td class="js-col"><span class="highlight">FLEXIBLE</span><br>Syntaxe permissive et concise</td>
+                </tr>
+                <tr>
+                    <td><strong>Usage principal</strong></td>
+                    <td class="java-col"><span class="highlight">ENTREPRISE</span><br>Applications desktop, Android, serveurs</td>
+                    <td class="js-col"><span class="highlight">WEB</span><br>Sites web, applications web, Node.js</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="code-section">
+        <h3>📝 EXEMPLES CONCRETS</h3>
+       
+        <h4>1. Déclaration de variables</h4>
+        <div class="code-container">
+            <div class="code-block">
+                <div class="code-header java-header">☕ JAVA</div>
+                <div class="code-content">
+int nombre = 42;
+String texte = "Hello";
+// nombre = "test"; ❌ ERREUR !
+// Types fixes et stricts</div>
+            </div>
+            <div class="code-block">
+                <div class="code-header js-header">🟨 JAVASCRIPT</div>
+                <div class="code-content">
+let variable = 42;
+variable = "Hello"; // ✅ OK !
+variable = true;    // ✅ OK !
+// Types flexibles et changeants</div>
+            </div>
+        </div>
+
+        <h4>2. Classe simple</h4>
+        <div class="code-container">
+            <div class="code-block">
+                <div class="code-header java-header">☕ JAVA</div>
+                <div class="code-content">
+public class Calculator {
+    private int result;
+   
+    public Calculator() {
+        this.result = 0;
+    }
+   
+    public int add(int a, int b) {
+        return a + b;
+    }
+}</div>
+            </div>
+            <div class="code-block">
+                <div class="code-header js-header">🟨 JAVASCRIPT</div>
+                <div class="code-content">
+class Calculator {
+    constructor() {
+        this.result = 0;
+    }
+   
+    add(a, b) {
+        return a + b;
+    }
+}
+// Ou plus simple :
+const add = (a, b) => a + b;</div>
+            </div>
+        </div>
+
+        <h4>3. Processus d'exécution</h4>
+        <div class="code-container">
+            <div class="code-block">
+                <div class="code-header java-header">☕ JAVA</div>
+                <div class="code-content">
+1. javac MonCode.java
+   → Crée MonCode.class
+  
+2. java MonCode
+   → Exécute le bytecode
+  
+⚠️ Compilation obligatoire</div>
+            </div>
+            <div class="code-block">
+                <div class="code-header js-header">🟨 JAVASCRIPT</div>
+                <div class="code-content">
+1. node moncode.js
+   → Exécution directe
+  
+OU dans le navigateur :
+<script>console.log("Hello")</script>
+
+✅ Pas de compilation</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="usage-section">
+        <h3>🎯 DOMAINES D'APPLICATION</h3>
+        <div class="usage-list">
+            <div class="usage-column">
+                <h4>☕ JAVA</h4>
+                <ul>
+                    <li><strong>Applications d'entreprise</strong> (banques, assurances)</li>
+                    <li><strong>Applications Android</strong></li>
+                    <li><strong>Serveurs web</strong> (Spring Boot)</li>
+                    <li><strong>Applications desktop</strong> (IntelliJ, Eclipse)</li>
+                    <li><strong>Big Data</strong> (Apache Kafka, Elasticsearch)</li>
+                </ul>
+            </div>
+            <div class="usage-column">
+                <h4>🟨 JAVASCRIPT</h4>
+                <ul>
+                    <li><strong>Sites web interactifs</strong> (React, Vue.js)</li>
+                    <li><strong>Applications web</strong> (Gmail, Facebook)</li>
+                    <li><strong>Serveurs web</strong> (Node.js, Express)</li>
+                    <li><strong>Applications mobiles</strong> (React Native)</li>
+                    <li><strong>Applications desktop</strong> (Electron: Discord, VS Code)</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div style="background: #e7f3ff; padding: 20px; border-radius: 10px; border-left: 6px solid #0066cc; margin-top: 30px;">
+        <h3 style="color: #0066cc; margin-top: 0;">💡 RÉSUMÉ</h3>
+        <p><strong>Java</strong> : Langage robuste, sécurisé et structuré pour les grandes applications d'entreprise.</p>
+        <p><strong>JavaScript</strong> : Langage flexible et rapide pour le développement web et les applications modernes.</p>
+        <p style="margin-bottom: 0;"><em>Ils partagent seulement le nom et quelques similarités syntaxiques, mais sont fondamentalement différents !</em></p>
+    </div>
+
+    <div style="text-align: center; margin-top: 40px; color: #6c757d;">
+        <p>📅 Document généré le <span id="currentDate"></span></p>
+    </div>
+
+    <script>
+        document.getElementById('currentDate').textContent = new Date().toLocaleDateString('fr-FR');
+    </script>
+</body>
+</html>
